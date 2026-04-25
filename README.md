@@ -34,6 +34,8 @@ Add the component to your yatline config:
 
 ## Colors
 
-< 65%  - Green
-65–85% - Yellow
-> 85%  - Red
+| Usage | Color |
+|---|---|
+| < 65% | Green |
+| 65–85% | Yellow |
+| > 85% | Red |
